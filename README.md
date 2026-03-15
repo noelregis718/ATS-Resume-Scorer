@@ -1,69 +1,77 @@
-# ATS Resume Scorer 📄
+# 🎯 ATS Resume Scorer
 
-An AI-powered tool that analyzes resumes against job descriptions to improve your chances of getting through Applicant Tracking Systems (ATS).
+An elegant, AI-driven assistant designed to bridge the gap between your professional profile and your dream job. By leveraging advanced Natural Language Processing and Google's Gemini 1.5 Pro, this tool provides actionable insights to optimize your resume for modern Applicant Tracking Systems (ATS).
 
-## 🎯 Key Features
+---
 
-- **Smart ATS Score**: Get a detailed 0-100 score based on resume-job description match
-- **Keyword Analysis**: Identifies critical missing keywords from your resume
-- **AI Suggestions**: Powered by Google's Gemini 1.5 Pro for intelligent improvements
-- **Multi-Format Support**: Works with PDF and DOCX resume formats
-- **Line-by-Line Analysis**: Detailed suggestions for each line of your resume
+## ✨ Key Features
 
-## ⚙️ Tech Stack
+- **🚀 Intelligent Scoring**: Receives a comprehensive 0-100 score based on semantic matching.
+- **🔍 Deep Keyword Analysis**: Identifies critical technical and soft skills missing from your profile.
+- **💡 Actionable AI Feedback**: Powered by Gemini 1.5 Pro for specific, line-by-line improvement suggestions.
+- **📄 Multi-Format Support**: Seamlessly processes both PDF and DOCX resume formats.
+- **🛠️ Section-by-Section Breakdown**: Analyzes individual parts of your resume for targeted optimization.
 
-- **Frontend**: Streamlit
-- **AI/ML**: 
-  - Google Gemini 1.5 Pro
-  - TF-IDF Vectorization
-  - scikit-learn
-- **Document Processing**: 
-  - pdfminer.six
-  - python-docx
+## 🛠️ Technology Stack
+
+| Component | Technology |
+| :--- | :--- |
+| **Frontend** | [Streamlit](https://streamlit.io/) |
+| **Intelligence** | [Google Gemini 1.5 Pro](https://ai.google.dev/) |
+| **Analysis** | Scikit-learn (TF-IDF), NLTK |
+| **Parsing** | PDFMiner.six, Python-Docx |
+| **Environment** | Python 3.8+ |
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Python 3.8+
-- Google Cloud API key
+
+- Python 3.8 or higher installed on your system.
+- A Google Gemini API Key. [Get one here](https://aistudio.google.com/app/apikey).
 
 ### Installation
 
-1. Clone the repository:
-```bash
-git clone https://github.com/noelregis718/ATS-Resume-Scorer.git
-cd ATS-Resume-Scorer
-```
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/noelregis718/ATS-Resume-Scorer.git
+   cd ATS-Resume-Scorer
+   ```
 
-2. Install dependencies:
-```bash
-pip install -r requirements.txt
-```
+2. **Set Up Environment**
+   Create a `.env` file in the root directory:
+   ```env
+   GOOGLE_API_KEY=your_api_key_here
+   ```
 
-3. Set up environment variables:
-   - Create a `.env` file
-   - Add your Google API key: `GOOGLE_API_KEY=your_key_here`
+3. **Install Dependencies**
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-4. Run the application:
-```bash
-streamlit run app.py
-```
+4. **Launch Application**
+   ```bash
+   streamlit run app.py
+   ```
 
-## 📱 Usage
+## 📈 Usage Guide
 
-1. Launch the application
-2. Paste the job description
-3. Upload your resume (PDF/DOCX)
-4. Click "Analyze Resume"
-5. Review:
-   - Your ATS Score
-   - Missing Keywords
-   - Suggested Improvements
+1. **Input**: Paste the target job description into the text area.
+2. **Upload**: Drag and drop your resume (PDF/DOCX).
+3. **Analyze**: Click the **Analyze Resume** button to start the processing.
+4. **Iterate**: Use the suggested improvements and missing keywords to refine your resume.
 
-## 💡 How It Works
+## 🗺️ Roadmap
 
-1. **Keyword Extraction**: Uses TF-IDF to identify key terms from job descriptions
-2. **Score Calculation**: Employs weighted keyword matching
-3. **AI Analysis**: Leverages Gemini 1.5 Pro for contextual suggestions
-4. **Report Generation**: Provides detailed, actionable feedback
+- [ ] Support for multiple languages.
+- [ ] Integration with LinkedIn profile export.
+- [ ] Direct PDF export of the optimized resume.
+- [ ] Historical score tracking.
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to open an issue or submit a pull request if you have ideas for improvements or new features.
+
+---
+
+*Developed with ❤️ by [Noel Regis](https://github.com/noelregis718)*
 
